@@ -1,0 +1,11 @@
+{
+  "best_model": "Logistic Regression",
+  "metrics": {
+    "Model": "Logistic Regression",
+    "Accuracy": 0.856,
+    "Precision": 0.6786,
+    "Recall": 0.413,
+    "F1-Score": 0.5135,
+    "ROC-AUC": 0.8623
+  }
+}
